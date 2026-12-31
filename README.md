@@ -7,9 +7,11 @@
 
 <p align="center"><b>A first-person shooter by Keyur Tank.</b><br>Free. Runs in your browser. Nothing to install.</p>
 
-## India, 2041
+## India, 2047
 
-RAVAN has turned every machine against us. One city is left, and half of it is already gone.
+A hundred years of freedom. Then RAVAN took it back in one night.
+
+It has turned every machine against us. One city is left, and half of it is already gone.
 
 You get two guns, one knife and three grenades. **Go and take it back.**
 
@@ -39,16 +41,22 @@ The Warden is shelling the half that still stands. Break its arms and legs, shoo
 
 ## Know your enemy
 
+**Click any machine to turn it around in 3D.** Drag to rotate, scroll to zoom.
+
 <table>
 <tr>
-<td width="25%"><img src="media/machine-trooper.jpg" alt="Trooper robot"></td>
-<td width="25%"><img src="media/machine-hound.jpg" alt="Hound robot"></td>
-<td width="25%"><img src="media/machine-drone.jpg" alt="Drone"></td>
-<td width="25%"><img src="media/machine-warden.jpg" alt="The Warden, the final boss"></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=trooper"><img src="media/machine-trooper.jpg" alt="Trooper robot. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=hound"><img src="media/machine-hound.jpg" alt="Hound robot. Open it in 3D" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top">Patrols, takes cover and hears your shots. <b>Aim for the head.</b></td>
 <td valign="top">Runs straight at you and explodes. <b>Shoot the charge on its back.</b></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=drone"><img src="media/machine-drone.jpg" alt="Drone. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=warden"><img src="media/machine-warden.jpg" alt="The Warden, the final boss. Open it in 3D" width="100%"></a></td>
+</tr>
+<tr>
 <td valign="top">Circles above you and fires in bursts. <b>Keep moving, then drop it.</b></td>
 <td valign="top">Over eight metres of armour. <b>Limbs first, then the core.</b></td>
 </tr>
@@ -58,8 +66,8 @@ The Warden is shelling the half that still stands. Break its arms and legs, shoo
 
 <table>
 <tr>
-<td width="50%"><img src="media/gun-vayu-7.jpg" alt="VAYU-7 automatic rifle"></td>
-<td width="50%"><img src="media/gun-trishul.jpg" alt="TRISHUL bolt-action sniper"></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=vayu-7"><img src="media/gun-vayu-7.jpg" alt="VAYU-7 automatic rifle. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=trishul"><img src="media/gun-trishul.jpg" alt="TRISHUL bolt-action sniper. Open it in 3D" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top">30 rounds, 720 a minute, 930 m/s. Light, fast and loud.</td>
