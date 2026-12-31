@@ -45,16 +45,16 @@ The Warden is shelling the half that still stands. Break its arms and legs, shoo
 
 <table>
 <tr>
-<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=trooper"><img src="media/machine-trooper.jpg" alt="Trooper robot. Open it in 3D" width="100%"></a></td>
-<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=hound"><img src="media/machine-hound.jpg" alt="Hound robot. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=trooper"><img src="media/machine-trooper.webp" alt="Trooper robot, turning. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=hound"><img src="media/machine-hound.webp" alt="Hound robot, turning. Open it in 3D" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top">Patrols, takes cover and hears your shots. <b>Aim for the head.</b></td>
 <td valign="top">Runs straight at you and explodes. <b>Shoot the charge on its back.</b></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=drone"><img src="media/machine-drone.jpg" alt="Drone. Open it in 3D" width="100%"></a></td>
-<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=warden"><img src="media/machine-warden.jpg" alt="The Warden, the final boss. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=drone"><img src="media/machine-drone.webp" alt="Drone, turning. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=warden"><img src="media/machine-warden.webp" alt="The Warden, the final boss, turning. Open it in 3D" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top">Circles above you and fires in bursts. <b>Keep moving, then drop it.</b></td>
@@ -66,8 +66,8 @@ The Warden is shelling the half that still stands. Break its arms and legs, shoo
 
 <table>
 <tr>
-<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=vayu-7"><img src="media/gun-vayu-7.jpg" alt="VAYU-7 automatic rifle. Open it in 3D" width="100%"></a></td>
-<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=trishul"><img src="media/gun-trishul.jpg" alt="TRISHUL bolt-action sniper. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=vayu-7"><img src="media/gun-vayu-7.webp" alt="VAYU-7 automatic rifle, turning. Open it in 3D" width="100%"></a></td>
+<td width="50%"><a href="https://keyurtank12.github.io/Robo-Apocalypse/view/?m=trishul"><img src="media/gun-trishul.webp" alt="TRISHUL bolt-action sniper, turning. Open it in 3D" width="100%"></a></td>
 </tr>
 <tr>
 <td valign="top">30 rounds, 720 a minute, 930 m/s. Light, fast and loud.</td>
